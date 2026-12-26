@@ -114,13 +114,13 @@ Here are public Piping Servers.
 Run a Piping Server on <http://localhost:8080> as follows.
 
 ```bash
-docker run -p 8080:8080 nwtgck/piping-server
+docker run -p 8080:8080 ghcr.io/neneka/piping-server
 ```
 
 Run a server in background and it automatically always restarts.
 
 ```bash
-docker run -p 8080:8080 -d --restart=always nwtgck/piping-server
+docker run -p 8080:8080 -d --restart=always ghcr.io/neneka/piping-server
 ```
 
 ## Self-host using portable binaries
