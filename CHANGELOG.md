@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 
 ## [Unreleased]
+### Changed
+* (Docker) Use node 24.24.0 as base docker image
+* (Docker) Publish images to ghcr.io/neneka/piping-server
+
+### Removed
+* (Docker) Drop linux/arm/v6 and linux/arm/v7 images because the base image no longer supports them
 
 ## [1.12.9] - 2023-04-08
 ### Changed
