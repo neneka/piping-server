@@ -1,4 +1,4 @@
-FROM node:16.20.0-alpine
+FROM node:24.24.0-alpine
 
 LABEL maintainer="Ryo Ota <nwtgck@nwtgck.org>"
 
@@ -13,7 +13,7 @@ WORKDIR /app
 # (from: https://stackoverflow.com/a/25571391/2885946)
 RUN npm ci && \
     npm run build && \
-    npm prune --production && \
+    npm prune --omit=dev && \
     npm cache clean --force
 
 # Run a server
